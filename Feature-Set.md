@@ -1,23 +1,23 @@
 # This is the initial MVP feature set for the app
 
-* User
+* ### User
   * Authentication 
   * Profile (Name, DP, etc.)
   * Metadata
   * Activity (posts made, reactions, posts shared etc.)
-* Post
+*### Post
   * text content
   * Comments
   * reactions
   * metadata
   * (hashtags)  
-* Feed
+* ### Feed
   * Posts from followed users 
   * based off subscribed topics (ie. follow hashtags #science) 
-* Comments
+* ### Comments
   * Reactions 
   * Replies (comments)
-* Interactions
+* ### Interactions
   * users follow
   * share post / "retweet" 
   * react to post 
