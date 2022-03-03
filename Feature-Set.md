@@ -27,5 +27,6 @@
   * view profile
   * subscribe to topics (e.g. #science)  -- Post MVP
   * Local notifications 
-  
+  * Searching for users to follow 
+  * Searching for posts 
 
