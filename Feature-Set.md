@@ -26,5 +26,6 @@
   * reporting user / reporting post 
   * view profile
   * subscribe to topics (e.g. #science)  -- Post MVP
+  * Local notifications 
   
 
