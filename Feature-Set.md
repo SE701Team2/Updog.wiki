@@ -13,7 +13,7 @@
   * (hashtags)  
 * ### Feed
   * Posts from followed users 
-  * based off subscribed topics (ie. follow hashtags #science) 
+  * based off subscribed topics (ie. follow hashtags #science) -- Post MVP
 * ### Comments
   * Reactions 
   * Replies (comments)
@@ -25,6 +25,6 @@
   * comment to post
   * reporting user / reporting post 
   * view profile
-  * subscribe to topics (e.g. #science) 
+  * subscribe to topics (e.g. #science)  -- Post MVP
   
 
