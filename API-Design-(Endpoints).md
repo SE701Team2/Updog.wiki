@@ -1,0 +1,1 @@
+`GET /users/{id}` Viewing users profile # If this is me, I have additional information 
