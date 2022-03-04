@@ -1,4 +1,4 @@
-`Feed
+### Feed
 
 GET /feed/home-timeline 
 Gets a list of tweets that the user follows.
@@ -9,6 +9,8 @@ Gets a list of tweets that the user has recently posted.
 GET /feed/trending 
 Get a list of the most popular hashtags.
 User Authentication
+
+### Users
 
 POST /users/login
 Used to login to the application.
@@ -32,9 +34,6 @@ Used to change your username, password, profile pic, and other details. Authenti
 DELETE /users/:id
 Used to delete the account. Authentication is required.
 User Activity
-
-GET /users/feed (id would be retrieved from authToken)
-Authentication required. Gets the posts that the user might be interested in based on the users that they follow and hashtags and things like that.
 
 GET /users/:id/following
 Get all the users that a user is following.
@@ -67,7 +66,8 @@ Get all the notifications for a certain user. Requires authentication.
 
 POST /subscribe
 Allows a user to subscribe to certain #.
-Post
+
+### Post
 
 GET /posts/:id
 Used to get the userID of the poster, as well the text that was posted, the timestamp, number of likes, retweets, and comments.
@@ -99,36 +99,50 @@ Specify a certain post to report.
 POST /posts/:id/share
 Used to share a post.
 
-Models
+### **Models**
 
-User
-·       id
-·       Email (needs to be unique)
-·       Password
-·       Username (eg. @name_, needs to be unique)
-·       ProfilePic (probably would be saved as bytes)
-·       Bio
-·       FollowedUsers (array of users followed)
-·       Followers (array of users who follow this user)
-·       Posts (posts that are exclusively posted by that user, includes comments)
-·       Likes (Array of posts liked)
-·       Shares (Array of shared posts)
+**User**
+* ·       id
+* ·       Email (needs to be unique)
+* ·       Password
+* ·       Username (eg. @name_, needs to be unique)
+* ·       ProfilePic (probably would be saved as bytes)
+* ·       Bio
+* ·       FollowedUsers (array of users followed)
+* ·       Followers (array of users who follow this user)
+* ·       Posts (posts that are exclusively posted by that user, includes comments)
+* ·       Likes (Array of posts liked)
+* ·       Shares (Array of shared posts)
 
 
-Post
-·       id
-·       Text content
-·       Author (type: User)
-·       Parent Post
-·       Children Posts (array of posts)
-·       usersLiked (array of users who likes the post)
-·       usersShared (array of users who shared the post)
-·       Timestamp of creation
-·       Attachments 
- 
-Attachment
-Filetype (string)
-Link to s3 bucket if image is included in a post
+**Post**
+* ·       id
+* ·       Text content
+* ·       Author (type: User)
+* ·       Parent Post
+* ·       Children Posts (array of posts)
+* ·       usersLiked (array of users who likes the post)
+* ·       usersShared (array of users who shared the post)
+* ·       Timestamp of creation
+* ·       Attachments 
+
+**Attachment**
+* Filetype (string)
+* Link to s3 bucket if image is included in a post
+
+**Things we're not sure about:**
+
+POST? /users/:id/toggle-follow
+Used to follow/unfollow a user. Requires authentication.
+
+POST? /users/:id/toggle-block
+Used to block/unblock a user. Requires authentication.
+
+POST? /users/:id/report
+Used to report a user. Requires authentication.
+
+POST? /posts/:id/toggle-react
+Specify a certain post to toggle reaction for.
  
 
 
