@@ -130,7 +130,7 @@ Used to share a post.
 * Filetype (string)
 * Link to s3 bucket if image is included in a post
 
-**Things we're not sure about:**
+### **Things we're not sure about:**
 
 POST? /users/:id/toggle-follow
 Used to follow/unfollow a user. Requires authentication.
