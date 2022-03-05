@@ -32,7 +32,7 @@ A post contains:
 - If a post is NOT a selected post, the component should be more condensed. This will be true for posts: on the dashboard, on a users profile, that are replies to some main post
 
 
-## Header + Bottom Nav (Aaron)
+## Header + Bottom Nav (Aaron, Andy)
 
 **Header**
 Holds the app logo, and the current logged in user
