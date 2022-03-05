@@ -15,9 +15,6 @@ User Authentication
 POST /users/login
 Used to login to the application.
 
-POST /users/create
-Used to create new user
-
 POST /users/logout
 Used to logout of the application.
 User Profile
