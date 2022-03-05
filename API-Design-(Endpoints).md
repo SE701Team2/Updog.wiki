@@ -19,13 +19,13 @@ Used to login to the application.
 ### User Profile
 
 GET /users/:id
-Requires authentication token. Used get to user information such as email address, profile message, username, profile pic, account creation date, number of followers, number of users that the user is following. Can be used to check the profiles of other users. 
+Requires authentication token. Used get to user information such as email address, profile message, username, nickname, profile pic, account creation date, number of followers, number of users that the user is following. Can be used to check the profiles of other users. 
 
 POST /users
 Used to create an account. Should generate a new user in the database. To create an account, user details such as username, password, and maybe things like email must be supplied.
 
 PUT /users
-Used to change your username, password, profile pic, and other details. Authentication is required.
+Used to change your username, nickname, password, profile pic, and other details. Authentication is required.
 
 DELETE /users
 Used to delete the account. Authentication is required.
@@ -100,29 +100,30 @@ Used to share a post.
 ### **Models**
 
 **User**
-* ·       id
-* ·       Email (needs to be unique)
-* ·       Password
-* ·       Username (eg. @name_, needs to be unique)
-* ·       ProfilePic (stored as a link)
-* ·       Bio
-* ·       FollowedUsers (array of users followed)
-* ·       Followers (array of users who follow this user)
-* ·       Posts (posts that are exclusively posted by that user, includes comments)
-* ·       Likes (Array of posts liked)
-* ·       Shares (Array of shared posts)
+* id
+* Email (needs to be unique)
+* Password
+* Username (eg. @name_, needs to be unique)
+* Nickname
+* ProfilePic (stored as a link)
+* Bio
+* FollowedUsers (array of users followed)
+* Followers (array of users who follow this user)
+* Posts (posts that are exclusively posted by that user, includes comments)
+* Likes (Array of posts liked)
+* Shares (Array of shared posts)
 
 
 **Post**
-* ·       id
-* ·       Text content
-* ·       Author (type: User)
-* ·       Parent Post
-* ·       Children Posts (array of posts)
-* ·       usersLiked (array of users who likes the post)
-* ·       usersShared (array of users who shared the post)
-* ·       Timestamp of creation
-* ·       Attachments 
+* id
+* Text content
+* Author (type: User)
+* Parent Post
+* Children Posts (array of posts)
+* usersLiked (array of users who likes the post)
+* usersShared (array of users who shared the post)
+* Timestamp of creation
+* Attachments 
 
 **Attachment**
 * Filetype (string)
