@@ -22,7 +22,7 @@ A post contains:
 - Simple User Details: The users nickname, username and profile picture. This component will be reused a lot in other pages.
 - Text content (images/videos planned)
 - Interaction counters/icons (likes, replies, shares). Clicking on the interaction icon will start some new interaction
-- If a post is a reply, the component should be more condensed to show that it is different from the main post
+- If a post is NOT a selected post, the component should be more condensed. This will be true for posts: on the dashboard, on a users profile, that are replies to some main post
 
 ## Header + Bottom Nav (Aaron)
 
