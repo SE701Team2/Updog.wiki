@@ -30,7 +30,7 @@ Used to change your username, password, profile pic, and other details. Authenti
 DELETE /users/:id
 Used to delete the account. Authentication is required.
 
-###User Activity
+### User Activity
 
 GET /users/:id/following
 Get all the users that a user is following.
