@@ -101,7 +101,7 @@ Used to share a post.
 * ·       Email (needs to be unique)
 * ·       Password
 * ·       Username (eg. @name_, needs to be unique)
-* ·       ProfilePic (probably would be saved as bytes)
+* ·       ProfilePic (stored as a link)
 * ·       Bio
 * ·       FollowedUsers (array of users followed)
 * ·       Followers (array of users who follow this user)
