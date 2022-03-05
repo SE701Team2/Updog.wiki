@@ -10,7 +10,7 @@ Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-i
 - Profile Settings
 - (Header + Bottom Nav)
 
-## Landing (Michael)
+## Landing (Michael,Ziming)
 The landing page is the page any visitor will see if they are not logged in. It is up to the designer if they want to include any sign up/in form on the landing page instead of a subpage.
 
 It will contain:
