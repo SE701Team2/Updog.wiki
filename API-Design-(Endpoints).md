@@ -19,15 +19,15 @@ Used to login to the application.
 ### User Profile
 
 GET /users/:id
-Used get to user information such as email address, profile message, username, profile pic, account creation date, number of followers, number of users that the user is following. Can be used to check the profiles of other users. 
+Requires authentication token. Used get to user information such as email address, profile message, username, profile pic, account creation date, number of followers, number of users that the user is following. Can be used to check the profiles of other users. 
 
-POST /users/:id
+POST /users
 Used to create an account. Should generate a new user in the database. To create an account, user details such as username, password, and maybe things like email must be supplied.
 
-PUT /users/:id
+PUT /users
 Used to change your username, password, profile pic, and other details. Authentication is required.
 
-DELETE /users/:id
+DELETE /users
 Used to delete the account. Authentication is required.
 
 ### User Activity
