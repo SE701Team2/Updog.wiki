@@ -2,12 +2,23 @@ Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-i
 
 # Pages
 - Dashboard 
-- Landing Page 
-- Sign in 
-- Sign up
+- Landing Page / registration / login
 - View post + comments
 - Notifications
 - Follows / Followers
 - Profile
 - Profile Settings
 - (Header + Bottom Nav)
+
+## Landing (Michael)
+
+
+## View Post + Comments (James C)
+
+
+## Header + Bottom Nav (Aaron)
+
+
+## Follows (Brendon)
+
+
