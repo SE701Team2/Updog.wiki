@@ -31,6 +31,6 @@ Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-i
 ## Profile (Bruce)
 
 
-## Profile Settings
+## Profile Settings (Jack C)
 
 
