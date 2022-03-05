@@ -12,7 +12,7 @@ User Authentication
 
 ### Users
 
-POST /users/login
+POST /users/authenticate
 Used to login to the application.
 
 ### User Profile
