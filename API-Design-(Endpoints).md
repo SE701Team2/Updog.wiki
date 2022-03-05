@@ -1,16 +1,17 @@
 ### Feed
 
-GET /feed/home-timeline 
+GET /feed
 Gets a list of tweets that the user follows.
+Optional params: hashTag can be used to filter based on hashtag.
 
 GET /feed/user-timeline 
 Gets a list of tweets that the user has recently posted.
 
 GET /feed/trending 
 Get a list of the most popular hashtags.
-User Authentication
 
-### Users
+
+### User Authentication
 
 POST /users/authenticate
 Used to login to the application.
