@@ -63,32 +63,49 @@ A users feed
 
 Contains:
 - A list of posts from the users followers (posts will be shown in condensed form, see posts component for more details)
-- A button to start making a post
+- A button to start making a post (this can either be present everywhere or as some dedicated button on the dashboard, designers choice)
 
-The tweet composer is grouped with this component. It should contain:
+The post composer is grouped with this component. It should contain:
 - The users profile picture
 - A text input 
 - If images/video support is added, a button to add an attachment
-- A button to send the tweet 
+- A button to send the post
 
 
 ## Notifications
-Shows all recent interactions for your tweets
+Shows all recent interactions for your posts
 
 Types of interactions:
 - Likes on your post. (If there are multiple likes in a row on the same post, they should be combined into one notification with the total number of likes)
 - Replies to your post. Should show the reply as a condensed post
 - Someone follows you. Should show their profile picture and name
-- Shares. Should show your tweet (and clicking on it should take you there), and have it work similarly to the consecutive likes above
+- Shares. Should show your post (and clicking on it should take you there), and have it work similarly to the consecutive likes above
 
 Each of these can be a separate component, up to the designer
 
 
 ## Profile (Bruce)
+A users profile details and posts
 
-
+Contains:
+- Profile picture
+- Profile banner
+- A header with a back button and search icon 
+- Username + Nickname
+- User biography
+- Date Joined
+- Following/Followers Count
+- List of posts (includes posts they shared)
+- If the user is browsing their own profile, there should be a button to edit it
+- If the user is browsing another profile, there should be a button to follow 
 
 
 ## Profile Settings (Jack C)
+Where a user can change their own profile's details
+
+It should show:
+- A header or footer with a cancel and save button
+- The profile banner and photo (clicking them should prompt a photo selector)
+- A list of profile details as a form (nickname, username, bio) and there should be form validation
 
 
