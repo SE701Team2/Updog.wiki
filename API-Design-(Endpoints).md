@@ -43,7 +43,8 @@ Get all the posts that that particular user has made, includes comments and repl
 
 GET /users/:id/liked-posts
 Get all the posts that that particular user has liked.
-User Interaction
+
+### User Interaction
 
 POST? /users/:id/toggle-follow
 Used to follow/unfollow a user. Requires authentication.
