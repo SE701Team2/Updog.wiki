@@ -58,7 +58,7 @@ Contains:
 - A list of users. Each user should be a simple user details. Optionally, a follow button could be added on each user so you can easily follow them (or if already followed, show that detail)
 
 
-## Dashboard
+## Dashboard(Mark)
 A users feed
 
 Contains:
