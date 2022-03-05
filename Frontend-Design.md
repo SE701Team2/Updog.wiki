@@ -72,7 +72,7 @@ The post composer is grouped with this component. It should contain:
 - A button to send the post
 
 
-## Notifications
+## Notifications(Bill)
 Shows all recent interactions for your posts
 
 Types of interactions:
