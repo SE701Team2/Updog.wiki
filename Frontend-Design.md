@@ -11,7 +11,14 @@ Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-i
 - (Header + Bottom Nav)
 
 ## Landing (Michael)
+The landing page is the page any visitor will see if they are not logged in. It is up to the designer if they want to include any sign up/in form on the landing page instead of a subpage.
 
+It will contain:
+- Some hero text to say what the app is
+- A sign in button
+- A sign up button
+
+The sign up and sign in pages are considered as subpages for this section and will just contain some form.
 
 ## View Post + Comments (James)
 When a user clicks on a post, they will be sent to the post view, where they can see the comments of posts. Each reply to a post is also a post that can be clicked on which will open its own post view
@@ -19,24 +26,67 @@ When a user clicks on a post, they will be sent to the post view, where they can
 Posts on the dashboard, user profile, post view, and posts replies can all share the same component:
 
 A post contains:
-- Simple User Details: The users nickname, username and profile picture. This component will be reused a lot in other pages.
+- Simple User Details: The users nickname, username and profile picture. This component will be reused a lot in other pages. Clicking on the users name or profile pic will take you to their profile
 - Text content (images/videos planned)
 - Interaction counters/icons (likes, replies, shares). Clicking on the interaction icon will start some new interaction
 - If a post is NOT a selected post, the component should be more condensed. This will be true for posts: on the dashboard, on a users profile, that are replies to some main post
 
+
 ## Header + Bottom Nav (Aaron)
+
+**Header**
+Holds the app logo, and the current logged in user
+
+- User Icon: Pressing should take you to your user page (unless the designer wants to have it open some side menu with more options)
+- App Logo: Pressing should take user home 
+
+**Footer**
+Contains the navigation buttons for the app.
+
+It should at least have the following links/icons:
+- Home 
+- Search
+- Notifications
 
 
 ## Follows (Brendon)
+Show the list of users a person follows, and a list of users who follow that person, is navigated to from a user profile
+
+Contains:
+- A simple header with a back button and label
+- Some buttons at the top to swap between followers and follows
+- A list of users. Each user should be a simple user details. Optionally, a follow button could be added on each user so you can easily follow them (or if already followed, show that detail)
 
 
 ## Dashboard
+A users feed
+
+Contains:
+- A list of posts from the users followers (posts will be shown in condensed form, see posts component for more details)
+- A button to start making a post
+
+The tweet composer is grouped with this component. It should contain:
+- The users profile picture
+- A text input 
+- If images/video support is added, a button to add an attachment
+- A button to send the tweet 
 
 
 ## Notifications
+Shows all recent interactions for your tweets
+
+Types of interactions:
+- Likes on your post. (If there are multiple likes in a row on the same post, they should be combined into one notification with the total number of likes)
+- Replies to your post. Should show the reply as a condensed post
+- Someone follows you. Should show their profile picture and name
+- Shares. Should show your tweet (and clicking on it should take you there), and have it work similarly to the consecutive likes above
+
+Each of these can be a separate component, up to the designer
 
 
 ## Profile (Bruce)
+
+
 
 
 ## Profile Settings (Jack C)
