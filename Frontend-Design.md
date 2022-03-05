@@ -28,7 +28,7 @@ Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-i
 ## Notifications
 
 
-## Profile
+## Profile (Bruce)
 
 
 ## Profile Settings
