@@ -57,7 +57,7 @@ Used to report a user. Requires authentication.
 
 GET /search
 Parameters: text used for searching.
-Used to search for users and posts.
+Used to search for users, posts, and hashtags.
 
 GET /notifications
 Get all the notifications for a certain user. Requires authentication.
