@@ -1,4 +1,7 @@
-Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-id=0%3A1
+# Overview
+
+We have decided to use mobile first design for this project, so we will start with a design that is optimized for mobile phones.
+Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-id=0%3A1 
 
 # Pages
 - Dashboard 
@@ -21,6 +24,8 @@ It will contain:
 The sign up and sign in pages are considered as subpages for this section and will just contain some form.
 
 ## View Post + Comments (James)
+[Link to Design](https://user-images.githubusercontent.com/54062686/156953269-4b99941c-6538-47c2-a21a-9ff7de675684.png)
+
 When a user clicks on a post, they will be sent to the post view, where they can see the comments of posts. Each reply to a post is also a post that can be clicked on which will open its own post view
 
 Posts on the dashboard, user profile, post view, and posts replies can all share the same component:
