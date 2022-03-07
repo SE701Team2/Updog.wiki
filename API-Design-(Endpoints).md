@@ -1,11 +1,11 @@
 ### Feed
 
 GET /feed
-Gets a list of tweets that the user follows.
+Gets a list of posts that the user follows.
 Optional params: hashTag can be used to filter based on hashtag.
 
 GET /feed/user-timeline 
-Gets a list of tweets that the user has recently posted.
+Gets a list of posts that the user has recently posted.
 
 GET /feed/trending 
 Get a list of the most popular hashtags.
@@ -68,7 +68,7 @@ Allows a user to subscribe to certain #.
 ### Post
 
 GET /posts/:id
-Used to get the userID of the poster, as well the text that was posted, the timestamp, number of likes, retweets, and comments.
+Used to get the userID of the poster, as well the text that was posted, the timestamp, number of likes, shares, and comments.
 
 POST /posts/create 
 Requires authentication. Allows a user to create a post. Should notify everyone that is currently following that user. Should specify the parent post should the post be a reply/comment.
