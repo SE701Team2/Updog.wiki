@@ -19,7 +19,7 @@
   * Replies (comments)
 * ### Interactions
   * users follow
-  * share post / "retweet" 
+  * share post
   * react to post 
   * make a post 
   * comment to post
