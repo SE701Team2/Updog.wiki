@@ -101,33 +101,30 @@ Used to share a post.
 
 **User**
 * id
-* Email (needs to be unique)
-* Password
-* Username (eg. @name_, needs to be unique)
-* Nickname
-* ProfilePic (stored as a link)
+* email (needs to be unique)
+* password
+* username (eg. @name_, needs to be unique)
+* nickname
+* profilePic (stored as a link)
+* profileBanner (stored as a link)
 * Bio
-* FollowedUsers (array of users followed)
-* Followers (array of users who follow this user)
-* Posts (posts that are exclusively posted by that user, includes comments)
-* Likes (Array of posts liked)
-* Shares (Array of shared posts)
-
+* followers (Array of Follower IDs)
+* following (Array of IDs of people the user follows)
+* posts (posts that are exclusively posted by that user, includes comments)
+* likes (Array of post IDs liked)
+* shares (Array IDs of shared posts)
+* joinedAt (unix timestamp)
 
 **Post**
 * id
-* Text content
-* Author (type: User)
-* Parent Post
-* Children Posts (array of posts)
-* usersLiked (array of users who likes the post)
-* usersShared (array of users who shared the post)
-* Timestamp of creation
-* Attachments 
-
-**Attachment**
-* Filetype (string)
-* Link to s3 bucket if image is included in a post
+* content (string)
+* author (userID)
+* parent (ID of parent post)
+* children (array of post IDs)
+* usersLiked (array of IDs of users who likes the post)
+* usersShared (array of IDs users who shared the post)
+* timestamp (unix timestamp indicating timestamp of creation)
+* Attachments (link to attachment in Firebase db)
 
 ### **Things we're not sure about:**
 
