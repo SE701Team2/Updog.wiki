@@ -1,14 +1,98 @@
-# Components (WIP)
+# Components
+
+## Summary
+
 In React, you use components to encapsulate elements of your UI. Each page will consist of multiple components, and those components can contain other components as well! 
 
 You can think of a component as a function that returns HTML, and that HTML will be shaped by the contents you pass to that function.
+
+## File Structure
+
+The name of a component should be in PascalCase and the name of the file it's in should be PascalCase.jsx. Use default exports on components, and when importing another component you should format it like this:
+
+`import Post from '../path/to/posts/PostController'`
+
+A component should exist in a folder with an appropriate name and contain only these files:
+
+post\
+-PostController.jsx\
+-PostView.jsx\
+-post.module.scss\
+-mock-data.js // only need this file if you are using mock data on the controller
+
+## Props
+
+Component arguments are called props. You pass in props like this:
+
+```js
+<Post data={data} showReplies />
+```
+
+Here, we are passing some object into the post component called data, which the component will use to render something. A flag called showReplies is also used as a shorthand for showReplies={true}.
+
+The component will be formatted to accept these props like this:
+
+```js
+const Post = ({ data, showReplies = false})
+```
+
+This "destructures" the props inputs into the variables data and showReplies. Here, showReplies is an optional input which defaults to false. If you were adding a <Post /> into a page, you would have to include data={something} and you woulthatdn't have to put showReplies. 
+
+## Passing functions as props 
+
+One of the main use of props is to pass a function to a component, which could be a function that manipulates data in the parent. 
+
+For example, pressing the button in the SomeComponent will trigger the onClick function in main, which increments currentState
+
+```js
+const Main = () => {
+  const [currentState, setState] = useState(0)
+
+  const onClick = () => {
+    setState(currentState + 1)  
+  }
+
+  return (
+    <div>{currentState}</div>
+    <SomeComponent onClick={onClick} />
+  )
+}
+
+const SomeComponent = ({ onClick }) = (
+  <button onClick={onClick}>
+    Press Me
+  </button>
+)
+```
+
+## Styling
+
+We are using scss styling with modules for our components. The advantage of using modules is that styles can be defined at a component level and they will be contained to that component.
+
+You should import and use styles like this:
+
+```js
+// post.module.scss
+.container {
+  display: flex
+}
+
+// PostView.jsx
+import classes from './post.module.scss'
+...
+  return (
+    <div className={classes.container}>
+    ...
+```
+
+## MVC
 
 We will utilize an MVC pattern to split our business logic from the view. Here is an example of a post component where the logic for liking a post is completely separated from the view. 
 
 The post controller might be called from some page with a list of posts, and each post has a different id. We use a redux hook to get the data of the post which is passed to the post view, showing the content of the post. 
 
 ```js
-export const PostController = ({ id }) => {
+const PostController = ({ id }) => {
   const { data, loading } = useGetPost(id)
   const [updateLike] = useUpdateLikeMutation()
 
@@ -21,10 +105,12 @@ export const PostController = ({ id }) => {
 
   return <PostView data={data} onLike={onLike} />
 }
+
+export default PostController
 ```
 
 ```js
-export const PostView = ({ data, onLike }) => {
+const PostView = ({ data, onLike }) => {
   return (
     <div>
       <span>{data.content}</span>
@@ -34,4 +120,6 @@ export const PostView = ({ data, onLike }) => {
     </div>
   )
 }
+
+export default PostView
 ```
