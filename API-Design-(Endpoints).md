@@ -70,7 +70,7 @@ Allows a user to subscribe to certain #.
 GET /posts/:id
 Used to get the userID of the poster, as well the text that was posted, the timestamp, number of likes, shares, and comments.
 
-POST /posts/create 
+POST /posts
 Requires authentication. Allows a user to create a post. Should notify everyone that is currently following that user. Should specify the parent post should the post be a reply/comment.
 
 DELETE /posts/:id
@@ -79,14 +79,7 @@ Allows a user to delete a post. Requires authentication
 PUT /posts/:id
 Allows a user to edit a post’s details. Requires authentication
 
-GET /posts/:id/replies
-Used to get the posts that are the children of the current post. For example, the child posts of a post will be the comments, and the child posts of a comment will be the replies to the comments.
-
 GET /posts/:id/parent
-View parent post.
-• Method: GET
-• Response payload: array of post representations (can be empty if this is the head/original post)
-• Response code: 200 if successful, 404 if post not found
 
 POST? /posts/:id/toggle-react
 Specify a certain post to react to or like. Can only like or react to a post once. If you react to a post again, then nothing will happen (error).
