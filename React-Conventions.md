@@ -6,6 +6,10 @@ In React, you use components to encapsulate elements of your UI. Each page will 
 
 You can think of a component as a function that returns HTML, and that HTML will be shaped by the contents you pass to that function.
 
+## MaterialUI
+
+We are using MaterialUI as a component library, if you are ever adding a component like a button, image, text input then you should check this list to see if it exists, and use that: https://mui.com/components/
+
 ## File Structure
 
 The name of a component should be in PascalCase and the name of the file it's in should be PascalCase.jsx. Use default exports on components, and when importing another component you should format it like this:
