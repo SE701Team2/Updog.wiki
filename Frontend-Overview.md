@@ -14,7 +14,23 @@ IMPORTANT: The initial design phase is for MOBILE DESIGN, so viewing it in full 
 ![image](https://user-images.githubusercontent.com/54062686/157154150-a0c3aaab-ff5c-47eb-b127-1e1e32c691da.png)
 ![image](https://user-images.githubusercontent.com/54062686/157154225-0d746c48-bbe4-4c26-bc46-73d49932473f.png)
 
+# Routes
 
+The page routes will be different if the user is logged in or not
+
+Authenitcated Routes:
+- / (feed)
+- /post/:id
+- /user/:username
+- /user/:username/follows (follows / followers list)
+- /settings (user details settings)
+- /notifications
+- /search
+
+Unauthenticated Routes:
+- / (landing page)
+- /signIn
+- /signUp
 
 # Pages
 - Dashboard 
