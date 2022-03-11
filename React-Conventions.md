@@ -10,6 +10,8 @@ You can think of a component as a function that returns HTML, and that HTML will
 
 We are using MaterialUI as a component library, if you are ever adding a component like a button, image, text input then you should check this list to see if it exists, and use that: https://mui.com/components/
 
+The MUI documentation is extensive and they provide code examples for every kind of configuration you need for a component.
+
 ## File Structure
 
 The name of a component should be in PascalCase and the name of the file it's in should be PascalCase.jsx. Use default exports on components, and when importing another component you should format it like this:
@@ -93,7 +95,9 @@ import classes from './post.module.scss'
 
 We will utilize an MVC pattern to split our business logic from the view. Here is an example of a post component where the logic for liking a post is completely separated from the view. 
 
-The post controller might be called from some page with a list of posts, and each post has a different id. We use a redux hook to get the data of the post which is passed to the post view, showing the content of the post. 
+The View component should contain NO logic. If the view needs logic, then it should be delegated to the controller by passing in props.
+
+Example: The post controller might be called from some page with a list of posts, and each post has a different id. The controller is in charge of getting the data for the post, and is also in charge of any logic that happens when a user interacts with a post. The View only contains the JSX that is displayed
 
 ```js
 const PostController = ({ id }) => {
@@ -114,16 +118,14 @@ export default PostController
 ```
 
 ```js
-const PostView = ({ data, onLike }) => {
-  return (
+const PostView = ({ data, onLike }) => (
     <div>
       <span>{data.content}</span>
       <button onClick={onLike} >
         Like
       </button>
     </div>
-  )
-}
+)
 
 export default PostView
 ```
