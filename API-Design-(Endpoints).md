@@ -1,15 +1,7 @@
 ### Feed
 
 GET /feed
-Gets a list of posts that the user follows.
-Optional params: hashTag can be used to filter based on hashtag.
-
-GET /feed/user-timeline 
-Gets a list of posts that the user has recently posted.
-
-GET /feed/trending 
-Get a list of the most popular hashtags.
-
+Gets a list of posts of users that the user follows.
 
 ### User Authentication
 
@@ -18,52 +10,36 @@ Used to login to the application.
 
 ### User Profile
 
-GET /users/:id
+GET /users/:username
 Requires authentication token. Used get to user information such as email address, profile message, username, nickname, profile pic, account creation date, number of followers, number of users that the user is following. Can be used to check the profiles of other users. 
 
 POST /users
-Used to create an account. Should generate a new user in the database. To create an account, user details such as username, password, and maybe things like email must be supplied.
+Used to create an account. Should generate a new user in the database. To create an account, user details such as username, password, nickname and email must be supplied.
 
 PUT /users
-Used to change your username, nickname, password, profile pic, and other details. Authentication is required.
+Used to change your username, nickname, profile pic, and other details. Authentication is required.
 
 DELETE /users
 Used to delete the account. Authentication is required.
 
 ### User Activity
 
-GET /users/:id/following
-Get all the users that a user is following.
+GET /users/:username/follow
+Get all the users that are following or are followed by a certain user.
 
-GET /users/:id/followers
-Get all the users that are following a certain user.
-
-GET /users/:id/all-posts
-Get all the posts that that particular user has made, includes comments and replies.
-
-GET /users/:id/liked-posts
-Get all the posts that that particular user has liked.
+GET /users/:username/activity
+Get all user activity, including likes, shares and posts
 
 ### User Interaction
 
-POST? /users/:id/toggle-follow
-Used to follow/unfollow a user. Requires authentication.
+POST /users/:username/follow
+Used to follow a user. Requires authentication.
 
-POST? /users/:id/toggle-block
-Used to block/unblock a user. Requires authentication.
-
-POST? /users/:id/report
-Used to report a user. Requires authentication.
-
-GET /search
-Parameters: text used for searching.
-Used to search for users, posts, and hashtags.
+DELETE /users/:username/follow
+Used to unfollow a user. Requires authentication.
 
 GET /notifications
 Get all the notifications for a certain user. Requires authentication.
-
-POST /subscribe
-Allows a user to subscribe to certain #.
 
 ### Post
 
@@ -79,60 +55,18 @@ Allows a user to delete a post. Requires authentication
 PUT /posts/:id
 Allows a user to edit a post’s details. Requires authentication
 
-GET /posts/:id/parent
+POST /posts/:id/like
+Specify a certain post to react to or like. Can only like or react to a post once. If you react to a post again, then nothing will happen.
 
-POST? /posts/:id/toggle-react
-Specify a certain post to react to or like. Can only like or react to a post once. If you react to a post again, then nothing will happen (error).
-
-POST /posts/:id/report
-Specify a certain post to report.
+DELETE /posts/:id/like
+Specify a certain post to unlike. Can only like or react to a post once. If you react to a post again, then nothing will happen.
 
 POST /posts/:id/share
 Used to share a post.
 
-### **Models**
+DELETE /posts/:id/share
+Used to unshare a post.
 
-**User**
-* id
-* email (needs to be unique)
-* password
-* username (eg. @name_, needs to be unique)
-* nickname
-* profilePic (stored as a link)
-* profileBanner (stored as a link)
-* Bio
-* followers (Array of Follower IDs)
-* following (Array of IDs of people the user follows)
-* posts (posts that are exclusively posted by that user, includes comments)
-* likes (Array of post IDs liked)
-* shares (Array IDs of shared posts)
-* joinedAt (unix timestamp)
-
-**Post**
-* id
-* content (string)
-* author (userID)
-* parent (ID of parent post)
-* children (array of post IDs)
-* usersLiked (array of IDs of users who likes the post)
-* usersShared (array of IDs users who shared the post)
-* timestamp (unix timestamp indicating timestamp of creation)
-* Attachments (link to attachment in Firebase db)
-
-### **Things we're not sure about:**
-
-POST? /users/:id/toggle-follow
-Used to follow/unfollow a user. Requires authentication.
-
-POST? /users/:id/toggle-block
-Used to block/unblock a user. Requires authentication.
-
-POST? /users/:id/report
-Used to report a user. Requires authentication.
-
-POST? /posts/:id/toggle-react
-Specify a certain post to toggle reaction for.
- 
 
 
 
