@@ -67,6 +67,9 @@ Used to share a post.
 DELETE /posts/:id/share
 Used to unshare a post.
 
+GET /posts/:id/interactions
+displays users who liked and shared a post.
+
 
 
 
