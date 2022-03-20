@@ -3,7 +3,7 @@
 We have decided to use mobile first design for this project, so we will start with a design that is optimized for mobile phones.
 Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-id=0%3A1 
 
-# How to run the front end as a dev
+## How to run the front end as a dev
 
 You need to clone the repository, then you should install dependencies by running `npm i` inside BOTH the root ("/") directory, and the frontend directory ("/frontend").
 
@@ -14,7 +14,13 @@ IMPORTANT: The initial design phase is for MOBILE DESIGN, so viewing it in full 
 ![image](https://user-images.githubusercontent.com/54062686/157154150-a0c3aaab-ff5c-47eb-b127-1e1e32c691da.png)
 ![image](https://user-images.githubusercontent.com/54062686/157154225-0d746c48-bbe4-4c26-bc46-73d49932473f.png)
 
-# Routes
+## Config 
+
+Variables that are needed across the whole application such as server url should be exported from config.js in the root file. This is located in the root of frontend as config.js
+
+# App Details
+
+## Routes
 
 The page routes will be different if the user is logged in or not
 
@@ -32,7 +38,7 @@ Unauthenticated Routes:
 - /signIn
 - /signUp
 
-# Pages
+## Pages
 - Dashboard 
 - Landing Page / registration / login
 - View post + comments
@@ -42,7 +48,7 @@ Unauthenticated Routes:
 - Profile Settings
 - (Header + Bottom Nav)
 
-## Landing (Michael,Ziming)
+### Landing (Michael,Ziming)
 The landing page is the page any visitor will see if they are not logged in. It is up to the designer if they want to include any sign up/in form on the landing page instead of a subpage.
 
 It will contain:
@@ -52,7 +58,7 @@ It will contain:
 
 The sign up and sign in pages are considered as subpages for this section and will just contain some form.
 
-## View Post + Comments (James)
+### View Post + Comments (James)
 [Link to Design](https://user-images.githubusercontent.com/54062686/156953269-4b99941c-6538-47c2-a21a-9ff7de675684.png)
 
 When a user clicks on a post, they will be sent to the post view, where they can see the comments of posts. Each reply to a post is also a post that can be clicked on which will open its own post view
@@ -66,7 +72,7 @@ A post contains:
 - If a post is NOT a selected post, the component should be more condensed. This will be true for posts: on the dashboard, on a users profile, that are replies to some main post
 
 
-## Header + Bottom Nav (Aaron, Andy)
+### Header + Bottom Nav (Aaron, Andy)
 
 **Header**
 Holds the app logo, and the current logged in user
@@ -83,7 +89,7 @@ It should at least have the following links/icons:
 - Notifications
 
 
-## Follows (Brendon)
+### Follows (Brendon)
 Show the list of users a person follows, and a list of users who follow that person, is navigated to from a user profile
 
 Contains:
@@ -92,7 +98,7 @@ Contains:
 - A list of users. Each user should be a simple user details. Optionally, a follow button could be added on each user so you can easily follow them (or if already followed, show that detail)
 
 
-## Dashboard(Mark, Henry)
+### Dashboard(Mark, Henry)
 A users feed
 
 Contains:
@@ -106,7 +112,7 @@ The post composer is grouped with this component. It should contain:
 - A button to send the post
 
 
-## Notifications(Bill)
+### Notifications(Bill)
 Shows all recent interactions for your posts
 
 Types of interactions:
@@ -118,7 +124,7 @@ Types of interactions:
 Each of these can be a separate component, up to the designer
 
 
-## Profile (Bruce)
+### Profile (Bruce)
 A users profile details and posts
 
 Contains:
@@ -134,7 +140,7 @@ Contains:
 - If the user is browsing another profile, there should be a button to follow 
 
 
-## Profile Settings (Jack C)
+### Profile Settings (Jack C)
 Where a user can change their own profile's details
 
 It should show:
