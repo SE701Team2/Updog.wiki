@@ -3,6 +3,7 @@
 * [Home](https://github.com/SE701Team2/Updog/wiki)
 * [Feature Set](https://github.com/SE701Team2/Updog/wiki/Feature-Set)
 * [Meeting Minutes](https://github.com/SE701Team2/Updog/wiki/Meeting-Minutes)
+* [Contributions](https://github.com/SE701Team2/Updog/wiki/Contributions)
 
 ## Backend Documentation
 * [API Endpoints](https://github.com/SE701Team2/Updog/wiki/API-Design-(Endpoints))
