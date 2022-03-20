@@ -1,5 +1,7 @@
 # Overview
 
+We have chosen React to be our frontend UI framework. 
+
 We have decided to use mobile first design for this project, so we will start with a design that is optimized for mobile phones.
 Link to Figma: https://www.figma.com/file/nzmwMJRLfTZ84UFRXk0GuQ/Untitled?node-id=0%3A1 
 
