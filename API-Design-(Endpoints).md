@@ -1,3 +1,5 @@
+n.b. this is a planning document and may not be accurate. For up-to-date endpoint specifications, see [Swagger API](https://github.com/SE701Team2/Updog/blob/main/backend/README.md#6-api-endpoints)
+
 ### Feed
 
 GET /feed
