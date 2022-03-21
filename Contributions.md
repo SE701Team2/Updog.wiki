@@ -11,7 +11,7 @@
 | Bruce Zeng | Added user page |
 | Dylan Jung | <ul><li>Endpoints for sharing posts</li><li>Posts DTO</li><li>Posts CRUD endpoints</li></ul> |
 | Henry Man | Dashboard / User feed page |
-| Henry Mitchell-Hibbert | <ul><li>OSS Repo Setup</li><li>Testing CI setup</li><li>Update jest to 27.5.1</li><li>Fixed typo in landing page</li><li>Added e2e testing framework</li></ul> |
+| Henry Mitchell-Hibbert | <ul><li>OSS Repo Setup</li><li>Testing CI setup</li><li>Update jest to 27.5.1</li><li>Documentation, quick-start guides</li><li>Added e2e testing framework</li><li>Demonstration</li></ul> |
 | Harris Tomy | <ul><li>Added PR template</li><li>Fixed YAML appearing in PR template</li><li>Removed use of secrets for DB login</li><li>Configured husky + lint staged</li><li>Configured eslint for markdown</li><li>Fixed prettier tab intendation</li></ul> |
 | Jia Qi Li | <ul><li>Validation for emails</li><li>API Documentation generation</li><li>Updated swagger</li></ul> |
 | Jack Morrow-Zhang | <ul><li>Backend authentication</li><li>User model and user DTO</li><li>POST /users should return auth token</li><li>Follow/unfollow endpoints</li><li>Post interactions endpoint</li></ul> |
