@@ -16,3 +16,5 @@ After inheriting the original Updog, through manual testing and otherwise, sever
 ![image](https://user-images.githubusercontent.com/68832471/161231510-d3f9bec3-6fc0-4c0a-a49b-9ffa155c9db0.png)
 ![image](https://user-images.githubusercontent.com/68832471/161231555-b9a76945-349b-4e28-bd25-83524ada907d.png)
 
+## Intent 
+Our intent with the redesign was to refine the current designs and create a stronger coherency with the user journey. As can be currently seen, with the original designs, there were several component designs not included. Furthermore, in the implementation, we recognised a need for more functionality, and our designs achieve this by showing the potential user flows.  
