@@ -15,6 +15,13 @@ After inheriting the original Updog, through manual testing and otherwise, sever
 ![image](https://user-images.githubusercontent.com/68832471/161231283-f69d67c6-5582-40d3-8301-5bf732044f1f.png)
 ![image](https://user-images.githubusercontent.com/68832471/161231510-d3f9bec3-6fc0-4c0a-a49b-9ffa155c9db0.png)
 ![image](https://user-images.githubusercontent.com/68832471/161231555-b9a76945-349b-4e28-bd25-83524ada907d.png)
+![image](https://user-images.githubusercontent.com/68832471/161243698-289be30b-f8d5-4dce-b1a1-41f7e5361cea.png)
+
 
 ## Intent 
-Our intent with the redesign was to refine the current designs and create a stronger coherency with the user journey. As can be currently seen, with the original designs, there were several component designs not included. Furthermore, in the implementation, we recognised a need for more functionality, and our designs achieve this by showing the potential user flows.  
+Our intent with the redesign was to refine the current designs and create a stronger coherency with the user journey. As can be currently seen, with the original designs, there were several component designs not included. Furthermore, in the implementation, we recognised a need for more functionality, and our designs achieve this by showing the potential user flows. 
+
+# Expansion
+Our user flows are expanded especially with settings and allowing user customisation. We've added the ability for users to change their profile background, and with that, the components needed to initiate this. Furthermore, we have added the choices around which interest tags to follow, implemented after also investigating similar applications to further develop the user experience.
+
+We also noticed that the application was built purely for a mobile design. As we believe that the design being reactive would be the best for allowing for long-term support, we have added a desktop view for implementation. This will allow for more users, as well as more methods of access for current users. 
