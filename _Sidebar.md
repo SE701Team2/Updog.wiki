@@ -13,5 +13,6 @@
 * [Overview](https://github.com/SE701Team2/Updog/wiki/Frontend-Overview)
 * [Design Details](https://github.com/SE701Team2/Updog/wiki/Frontend-Design-Details)
 * [Conventions](https://github.com/SE701Team2/Updog/wiki/React-Conventions)
+* [Frontend UI Redesign](https://github.com/SE701Team2/Updog/wiki/Frontend-UI-Redesign)
 
 
