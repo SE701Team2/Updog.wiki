@@ -1,2 +1,18 @@
 ## Overview
 After inheriting the original Updog, through manual testing and otherwise, several different changes were identified that could be actioned. One was working on redesigning the UI for Updog. From this, the team looked at the original designs that were implemented and sought to improve the user experience, user journey, and to bring forward a consistent UI suited to modern-day peers. 
+
+## Original Designs
+![image](https://user-images.githubusercontent.com/68832471/161229568-6ed937f3-565d-4a36-88b1-c9c837487519.png)
+![image](https://user-images.githubusercontent.com/68832471/161229642-57a94bca-3448-4fd8-b6b1-e97f3c3faf2a.png)
+
+## Original Implementation 
+![image](https://user-images.githubusercontent.com/68832471/161230210-aeac604a-db2d-49e0-a059-3339d6e78166.png)
+
+## UI Redesign 
+![image](https://user-images.githubusercontent.com/68832471/161230779-f4a1ef8d-17b7-459e-ae60-6f3b53b552d6.png)
+![image](https://user-images.githubusercontent.com/68832471/161231094-2361902e-2c06-4e70-954c-85c71c3118fd.png)
+![image](https://user-images.githubusercontent.com/68832471/161231219-3ec4fad4-b57c-4fdd-9219-9b1cc65c3ec7.png)
+![image](https://user-images.githubusercontent.com/68832471/161231283-f69d67c6-5582-40d3-8301-5bf732044f1f.png)
+![image](https://user-images.githubusercontent.com/68832471/161231510-d3f9bec3-6fc0-4c0a-a49b-9ffa155c9db0.png)
+![image](https://user-images.githubusercontent.com/68832471/161231555-b9a76945-349b-4e28-bd25-83524ada907d.png)
+
