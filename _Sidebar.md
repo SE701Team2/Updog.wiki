@@ -3,7 +3,9 @@
 * [Home](https://github.com/SE701Team2/Updog/wiki)
 * [Feature Set](https://github.com/SE701Team2/Updog/wiki/Feature-Set)
 * [Meeting Minutes](https://github.com/SE701Team2/Updog/wiki/Meeting-Minutes)
+* [Meeting Minutes V2](https://github.com/SE701Team2/Updog/wiki/Meeting-Minutes-V2)
 * [Contributions](https://github.com/SE701Team2/Updog/wiki/Contributions)
+* [Contributions V2](https://github.com/SE701Team2/Updog/wiki/Contributions-V2)
 
 ## Backend Documentation
 * [Overview](https://github.com/SE701Team2/Updog/wiki/Backend-Overview)
