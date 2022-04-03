@@ -24,7 +24,7 @@
 | Shreya Singaraju | <ul><li>Contributed to Design Team & Frontend Team</li><li>Created Figma design for notifications page</li><li>Implemented Search Bar Component</li><li>Connected frontend and backend post commenting to make feature fully functional</li></ul> |
 | Stephy Yu | (contribution) |
 | SV Singh | (contribution) |
-| Thomas Holster | (contribution) |
+| Thomas Holster | <ul><li>Contributed to the Backend Team</li><li>Refactored Activity and Feed endpoints</li></ul> |
 | Yulia Pechorina | <ul><li>Contributed to the Backend Team</li><li>Implemented a search endpoint for users and top/latest posts</li></ul> |
 
 
