@@ -16,7 +16,7 @@
 | Jenny Wang | (contribution) |
 | Jessica Fenwick | none |
 | Kirsty Gong | (contribution) |
-| Lilly Zhang | (contribution) |
+| Lilly Zhang | <ul><li>FContributed to frontend team</li><li>Added generic confirmation popup component</li><li></li>Handling wiki updates for team 1 (meetings, contributions setup, UI redesign)</ul> |
 | Nicholas Bates | (contribution) |
 | Pooja Patel | <ul><li>Contributed to Frontend Team</li><li>Created Figma design for Loading Page</li><li>Implemented the Loading Page and connected it to the other pages.</li></ul> |
 | Raymond Li | (contribution) |
