@@ -15,7 +15,7 @@
 | Jafar Maash | (contribution) |
 | Jenny Wang | <ul><li>Contributed to frontend + backend team</li><li>Create top/latest/people posts component</li><li>Update feed endpoint to return additional posts based on user's interests when feed below posts threshold</li></ul> |
 | Jessica Fenwick | none |
-| Kirsty Gong | (contribution) |
+| Kirsty Gong | <ul><li>Contributed to frontend team</li><li>Created the set banner component</li><li>Set up the connection to backend for update banner and bio</li><li>Implemented to logout feature</li><li>Creating tests</li></ul> |
 | Lilly Zhang | <ul><li>Contributed to frontend team</li><li>Added generic confirmation popup component</li><li></li>Handling wiki updates for team 1 (meetings, contributions setup, UI redesign)</li><li>Demo presentation</li></ul> |
 | Nicholas Bates | (contribution) |
 | Pooja Patel | <ul><li>Contributed to Frontend Team</li><li>Created Figma design for Loading Page</li><li>Implemented the Loading Page and connected it to the other pages.</li></ul> |
