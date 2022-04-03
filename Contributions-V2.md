@@ -8,7 +8,7 @@
 | Arathi Biju | (contribution) |
 | Cheng-Zhen Yang | <ul><li>Owner/Design & Frontend Lead</li><li>Replace broken devops to working one</li><li>Create Figma design for Search page</li><li>Implement Post input component</li><li>Add tags and handles to post view</li><li>Implement and connect Search page</li><li>Restyle notifications to be responsive</li><li>Add support to get comments from getActivity</li><li>Record demo for presentation</li></ul> |
 | Danil Linkov | (contribution) |
-| Dhvani Shah | <ul><li>Contributed to Owner/Design Team & Frontend Team</li><li>Created Figma design for Change Banner popup, Edit Bio popup, Confirmation message popup.</li><li>Implemented `UserSearchDetails` Component.</li><li>Implemented Notification and Notification On-Click with Arathi.</li></ul> |
+| Dhvani Shah | <ul><li>Contributed to Owner/Design Team & Frontend Team</li><li>Created Figma design for Change Banner popup, Edit Bio popup, Confirmation message popup.</li><li>Implemented `UserSearchDetails` Component.</li><li>Implemented Notification Page and Notification On-Click with Arathi.</li></ul> |
 | Do Hyun Lee | (contribution) |
 | Eric Stuart | (contribution) |
 | Flynn Fromont | (contribution) |
