@@ -21,7 +21,7 @@
 | Pooja Patel | (contribution) |
 | Raymond Li | (contribution) |
 | Shrey Tailor | (contribution) |
-| Shreya Singaraju | (contribution) |
+| Shreya Singaraju | <ul><li>Contributed to Design Team & Frontend Team</li><li>Created Figma design for notifications page</li><li>Implemented Search Bar Component</li><li>Connected frontend and backend post commenting to make feature fully functional</li></ul> |
 | Stephy Yu | (contribution) |
 | SV Singh | (contribution) |
 | Thomas Holster | (contribution) |
