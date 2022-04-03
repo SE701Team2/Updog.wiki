@@ -11,7 +11,7 @@
 | Dhvani Shah | <ul><li>Contributed to Owner/Design Team & Frontend Team</li><li>Created Figma design for the following <ul><li>Change Banner popup</li><li> Confirmation message popup<li>Edit Bio popup</li></li><li>Implemented `UserSearchDetails` Component.</li><li>Implemented `Notification Page` and `Notification On-Click` with Arathi.</li></ul> |
 | Do Hyun Lee | (contribution) |
 | Eric Stuart | (contribution) |
-| Flynn Fromont | (contribution) |
+| Flynn Fromont | <ul><li>Setup Tag database</li><li>Setup tag controllers</li><li>Add in mock data</li><li>Redesigned Activity figma page</li><li>Updated database migration files</li></ul> |
 | Jafar Maash | (contribution) |
 | Jenny Wang | <ul><li>Contributed to frontend + backend team</li><li>Create top/latest/people posts component</li><li>Update feed endpoint to return additional posts based on user's interests when feed below posts threshold</li></ul> |
 | Jessica Fenwick | none |
