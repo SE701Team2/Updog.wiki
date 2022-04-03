@@ -4,7 +4,7 @@
 
 | Name |  Contributions |
 | ---- |  ------------- |
-| Template | <ul><li>Example</li><li>Example</li><li>Example</li></ul> |
+| Template |<ul><li>Example</li><li>Example</li><li>Example</li></ul> |
 | Arathi Biju | (contribution) |
 | Cheng-Zhen Yang | (contribution) |
 | Danil Linkov | (contribution) |
