@@ -1,1 +1,25 @@
-Team 1 Minutes
+### Full Team
+
+[3_22_22 Full team meeting (start of assignment 2).pdf](https://github.com/SE701Team2/Updog/files/8403918/3_22_22.Full.team.meeting.start.of.assignment.2.pdf)
+
+[3_29_22 Full team meeting.pdf](https://github.com/SE701Team2/Updog/files/8403914/3_29_22.Full.team.meeting.pdf)
+
+
+### Frontend
+
+[3_24_22 Updog Frontend Meeting .pdf](https://github.com/SE701Team2/Updog/files/8403912/3_24_22.Updog.Frontend.Meeting.pdf)
+
+[3_29_22 Updog Frontend Meeting .pdf](https://github.com/SE701Team2/Updog/files/8403916/3_29_22.Updog.Frontend.Meeting.pdf)
+
+
+### Backend
+
+[3_24_22 Backend meeting.pdf](https://github.com/SE701Team2/Updog/files/8403911/3_24_22.Backend.meeting.pdf)
+
+
+### Owner/Design
+
+[3_22_22 Design team meeting.pdf](https://github.com/SE701Team2/Updog/files/8403908/3_22_22.Design.team.meeting.pdf)
+
+[3_23_22 Owner_Design Team.pdf](https://github.com/SE701Team2/Updog/files/8403910/3_23_22.Owner_Design.Team.pdf)
+
