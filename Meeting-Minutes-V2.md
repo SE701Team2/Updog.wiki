@@ -18,13 +18,13 @@ Cheng-Zhen, Arathi, Daniel, Eric, Pooja, Nicholas, Tyler, Raymond, Raymond, Shre
 ### Backend
 Flynn, Thomas, Jafar, Stephy, Yulia, Danil 
 
-[3_24_22 Backend meeting.pdf](https://github.com/SE701Team2/Updog/files/8403911/3_24_22.Backend.meeting.pdf)
+- [3_24_22 Backend meeting.pdf](https://github.com/SE701Team2/Updog/files/8403911/3_24_22.Backend.meeting.pdf)
 
 
 ### Owner/Design
 Cheng-Zhen, Flynn, Dhvani, Shrey, Shreya
 
-[3_22_22 Design team meeting.pdf](https://github.com/SE701Team2/Updog/files/8403908/3_22_22.Design.team.meeting.pdf)
+- [3_22_22 Design team meeting.pdf](https://github.com/SE701Team2/Updog/files/8403908/3_22_22.Design.team.meeting.pdf)
 
-[3_23_22 Owner_Design Team.pdf](https://github.com/SE701Team2/Updog/files/8403910/3_23_22.Owner_Design.Team.pdf)
+- [3_23_22 Owner_Design Team.pdf](https://github.com/SE701Team2/Updog/files/8403910/3_23_22.Owner_Design.Team.pdf)
 
