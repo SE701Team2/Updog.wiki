@@ -25,7 +25,7 @@
 | Stephy Yu | (contribution) |
 | SV Singh | (contribution) |
 | Thomas Holster | (contribution) |
-| Yulia Pechorina | (contribution) |
+| Yulia Pechorina | <ul><li>Contributed to the Backend Team</li><li>Implemented a search endpoint for users and top/latest posts</li></ul> |
 
 
 
