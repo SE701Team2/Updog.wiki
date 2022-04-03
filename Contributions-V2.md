@@ -13,7 +13,7 @@
 | Eric Stuart | (contribution) |
 | Flynn Fromont | (contribution) |
 | Jafar Maash | (contribution) |
-| Jenny Wang | (contribution) |
+| Jenny Wang | <ul><li>Contributed to frontend + backend team</li><li>Create top/latest/people posts component</li><li>Update feed endpoint to return additional posts based on user's interests when feed below posts threshold</li></ul> |
 | Jessica Fenwick | none |
 | Kirsty Gong | (contribution) |
 | Lilly Zhang | <ul><li>Contributed to frontend team</li><li>Added generic confirmation popup component</li><li></li>Handling wiki updates for team 1 (meetings, contributions setup, UI redesign)</li><li>Demo presentation</li></ul> |
