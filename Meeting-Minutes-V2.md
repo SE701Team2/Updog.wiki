@@ -22,6 +22,7 @@ Flynn, Thomas, Jafar, Stephy, Yulia, Danil
 
 
 ### Owner/Design
+Cheng-Zhen, Flynn, Dhvani, Shrey, Shreya
 
 [3_22_22 Design team meeting.pdf](https://github.com/SE701Team2/Updog/files/8403908/3_22_22.Design.team.meeting.pdf)
 
