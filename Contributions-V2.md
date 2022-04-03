@@ -18,7 +18,7 @@
 | Kirsty Gong | (contribution) |
 | Lilly Zhang | (contribution) |
 | Nicholas Bates | (contribution) |
-| Pooja Patel | (contribution) |
+| Pooja Patel | <ul><li>Contributed to Frontend Team</li><li>Created Figma design for Loading Page</li><li>Implemented the Loading Page and connected it to the other pages.</li></ul> |
 | Raymond Li | (contribution) |
 | Shrey Tailor | <ul><li>Contributed to the Owner/Design & Frontend team</li><li>Created Figma designs for the following: <ul><li>Choose Interests page</li><li>Create Post page</li><li>Post component</li><li>Sign Out button</li><ul></li><li>Implemented components `Category`, `Tag`, and `ChooseInterests` page</li><li>Connected `ChooseInterests` frontend to the backend</li><li>Fixed a frontend configuration bug relating to backend connection</li></ul> |
 | Shreya Singaraju | <ul><li>Contributed to Design Team & Frontend Team</li><li>Created Figma design for notifications page</li><li>Implemented Search Bar Component</li><li>Connected frontend and backend post commenting to make feature fully functional</li></ul> |
