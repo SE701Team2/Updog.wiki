@@ -6,7 +6,7 @@
 | ---- |  ------------- |
 | Template |<ul><li>Example</li><li>Example</li><li>Example</li></ul> |
 | Arathi Biju | (contribution) |
-| Cheng-Zhen Yang | <ul><li>Design & Frontend Lead</li><li>Replace broken devops to working one</li><li>Create Figma design for Search page</li><li>Implement Post input component</li><li>Add tags and handles to post view</li><li>Implement and connect Search page</li><li>Restyle notifications to be responsive</li><li>Add support to get comments from getActivity</li><li>Record demo for presentation</li></ul> |
+| Cheng-Zhen Yang | <ul><li>Owner/Design & Frontend Lead</li><li>Replace broken devops to working one</li><li>Create Figma design for Search page</li><li>Implement Post input component</li><li>Add tags and handles to post view</li><li>Implement and connect Search page</li><li>Restyle notifications to be responsive</li><li>Add support to get comments from getActivity</li><li>Record demo for presentation</li></ul> |
 | Danil Linkov | (contribution) |
 | Dhvani Shah | (contribution) |
 | Do Hyun Lee | (contribution) |
