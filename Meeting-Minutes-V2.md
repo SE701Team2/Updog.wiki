@@ -6,6 +6,7 @@
 
 
 ### Frontend
+Cheng-Zhen, Arathi, Daniel, Eric, Pooja, Nicholas, Tyler, Raymond, Raymond, Shreya, Lilly, Kirsty, SV, Shrey, Dhvani
 
 [3_24_22 Updog Frontend Meeting .pdf](https://github.com/SE701Team2/Updog/files/8403912/3_24_22.Updog.Frontend.Meeting.pdf)
 
@@ -15,6 +16,7 @@
 
 
 ### Backend
+Flynn, Thomas, Jafar, Stephy, Yulia, Danil 
 
 [3_24_22 Backend meeting.pdf](https://github.com/SE701Team2/Updog/files/8403911/3_24_22.Backend.meeting.pdf)
 
