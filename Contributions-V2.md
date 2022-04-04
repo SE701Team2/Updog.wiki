@@ -5,7 +5,7 @@
 | Name |  Contributions |
 | ---- |  ------------- |
 | Template |<ul><li>Example</li><li>Example</li><li>Example</li></ul> |
-| Arathi Biju | (contribution) |
+| Arathi Biju | <ul><li>Contributed to Frontend Team</li><li>Created `NotficationCard` component</li><li>Refactored `NotficationPageController` and implemented `Notification On-click`</li></ul>  |
 | Cheng-Zhen Yang | <ul><li>Owner/Design & Frontend Lead</li><li>Replace broken devops to working one</li><li>Create Figma design for Search page</li><li>Implement Post input component</li><li>Add tags and handles to post view</li><li>Implement and connect Search page</li><li>Restyle notifications to be responsive</li><li>Add support to get comments from getActivity</li><li>Record demo for presentation</li></ul> |
 | Danil Linkov | (contribution) |
 | Dhvani Shah | <ul><li>Contributed to Owner/Design Team & Frontend Team</li><li>Created Figma design for the following <ul><li>Change Banner popup</li><li> Confirmation message popup<li>Edit Bio popup</li></li><li>Implemented `UserSearchDetails` Component.</li><li>Implemented `Notification Page` and `Notification On-Click` with Arathi.</li></ul> |
