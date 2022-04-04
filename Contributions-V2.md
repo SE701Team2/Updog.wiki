@@ -12,7 +12,7 @@
 | Do Hyun Lee | (contribution) |
 | Eric Stuart | <ul><li>Contributed to Frontend Team</li><li>Connected frontend and backend for uploading profile picture</li><li>Completed functionality for uploading profile picture on frontend</li><li>Helped fix uploading images to backend and fixed updating profile endpoint</li></ul> |
 | Flynn Fromont | <ul><li>Setup Tag/PostTags database</li><li>Setup tag controllers</li><li>Add in mock data</li><li>Redesigned Activity figma page</li><li>Updated database migration files</li><li>Presented in demo</li></ul> |
-| Jafar Maash | (contribution) |
+| Jafar Maash | <ul><li>Contributed to the backend team</li><li>Refactored authentication to a middleware to greatly reduce duplicate code in every endpoint</li><li>Rewrote the README to correct the instructions for setting up and running the backend</li></ul> |
 | Jenny Wang | <ul><li>Contributed to frontend + backend team</li><li>Create top/latest/people posts component</li><li>Update feed endpoint to return additional posts based on user's interests when feed below posts threshold</li></ul> |
 | Jessica Fenwick | none |
 | Kirsty Gong | <ul><li>Contributed to frontend team</li><li>Created the set banner component</li><li>Set up the connection to backend for update banner and bio</li><li>Implemented to logout feature</li><li>Creating tests</li></ul> |
