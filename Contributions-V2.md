@@ -17,7 +17,7 @@
 | Jessica Fenwick | none |
 | Kirsty Gong | <ul><li>Contributed to frontend team</li><li>Created the set banner component</li><li>Set up the connection to backend for update banner and bio</li><li>Implemented to logout feature</li><li>Creating tests</li></ul> |
 | Lilly Zhang | <ul><li>Contributed to frontend team</li><li>Added generic confirmation popup component</li><li></li>Handling wiki updates for team 1 (meetings, contributions setup, UI redesign)</li><li>Demo presentation</li></ul> |
-| Nicholas Bates | (contribution) |
+| Nicholas Bates | <ul><li>Contributed to frontend team</li><li>Added website previews for a URL detected in a post</li><li></li>Add desktop friendly dashboard page</li></ul> |
 | Pooja Patel | <ul><li>Contributed to Frontend Team</li><li>Created Figma design for Loading Page</li><li>Implemented the Loading Page and connected it to the other pages.</li></ul> |
 | Raymond Li | (contribution) |
 | Shrey Tailor | <ul><li>Contributed to the Owner/Design & Frontend team</li><li>Created Figma designs for the following: <ul><li>Choose Interests page</li><li>Create Post page</li><li>Post component</li><li>Sign Out button</li><ul></li><li>Implemented components `Category`, `Tag`, and `ChooseInterests` page</li><li>Connected `ChooseInterests` frontend to the backend</li><li>Fixed a frontend configuration bug relating to backend connection</li></ul> |
