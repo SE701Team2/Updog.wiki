@@ -10,7 +10,7 @@
 | Danil Linkov | (contribution) |
 | Dhvani Shah | <ul><li>Contributed to Owner/Design Team & Frontend Team</li><li>Created Figma design for the following <ul><li>Change Banner popup</li><li> Confirmation message popup<li>Edit Bio popup</li></li><li>Implemented `UserSearchDetails` Component.</li><li>Implemented `Notification Page` and `Notification On-Click` with Arathi.</li></ul> |
 | Do Hyun Lee | (contribution) |
-| Eric Stuart | (contribution) |
+| Eric Stuart | <ul><li>Contributed to Frontend Team</li><li>Connected frontend and backend for uploading profile picture</li><li>Completed functionality for uploading profile picture on frontend</li><li>Helped fix uploading images to backend and fixed updating profile endpoint</li></ul> |
 | Flynn Fromont | <ul><li>Setup Tag/PostTags database</li><li>Setup tag controllers</li><li>Add in mock data</li><li>Redesigned Activity figma page</li><li>Updated database migration files</li><li>Presented in demo</li></ul> |
 | Jafar Maash | (contribution) |
 | Jenny Wang | <ul><li>Contributed to frontend + backend team</li><li>Create top/latest/people posts component</li><li>Update feed endpoint to return additional posts based on user's interests when feed below posts threshold</li></ul> |
