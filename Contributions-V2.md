@@ -19,7 +19,7 @@
 | Lilly Zhang | <ul><li>Contributed to frontend team</li><li>Added generic confirmation popup component</li><li></li>Handling wiki updates for team 1 (meetings, contributions setup, UI redesign)</li><li>Demo presentation</li></ul> |
 | Nicholas Bates | <ul><li>Contributed to frontend team</li><li>Added website previews for a URL detected in a post</li><li></li>Attempted to add desktop friendly dashboard page [#237](https://github.com/SE701Team2/Updog/pull/237)</li></ul> |
 | Pooja Patel | <ul><li>Contributed to Frontend Team</li><li>Created Figma design for Loading Page</li><li>Implemented the Loading Page and connected it to the other pages.</li></ul> |
-| Raymond Li | (contribution) |
+| Raymond Li | <ul><li>Contributed to Frontend Team</li><li>Implement the frontend edit bio pop up componenet</li><li>Cypress Integration test for posting a new post page</li></ul> |
 | Shrey Tailor | <ul><li>Contributed to the Owner/Design & Frontend team</li><li>Created Figma designs for the following: <ul><li>Choose Interests page</li><li>Create Post page</li><li>Post component</li><li>Sign Out button</li><ul></li><li>Implemented components `Category`, `Tag`, and `ChooseInterests` page</li><li>Connected `ChooseInterests` frontend to the backend</li><li>Fixed a frontend configuration bug relating to backend connection</li></ul> |
 | Shreya Singaraju | <ul><li>Contributed to Design Team & Frontend Team</li><li>Created Figma design for notifications page</li><li>Implemented Search Bar Component</li><li>Connected frontend and backend post commenting to make feature fully functional</li></ul> |
 | Stephy Yu | <ul><li>Contributed to the Backend Team</li><li>Extend notification endpoint to return new followers and added tests</li></ul> |
