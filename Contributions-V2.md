@@ -22,7 +22,7 @@
 | Raymond Li | (contribution) |
 | Shrey Tailor | <ul><li>Contributed to the Owner/Design & Frontend team</li><li>Created Figma designs for the following: <ul><li>Choose Interests page</li><li>Create Post page</li><li>Post component</li><li>Sign Out button</li><ul></li><li>Implemented components `Category`, `Tag`, and `ChooseInterests` page</li><li>Connected `ChooseInterests` frontend to the backend</li><li>Fixed a frontend configuration bug relating to backend connection</li></ul> |
 | Shreya Singaraju | <ul><li>Contributed to Design Team & Frontend Team</li><li>Created Figma design for notifications page</li><li>Implemented Search Bar Component</li><li>Connected frontend and backend post commenting to make feature fully functional</li></ul> |
-| Stephy Yu | (contribution) |
+| Stephy Yu | <ul><li>Contributed to the Backend Team</li><li>Extend notification endpoint to return new followers and added tests</li></ul> |
 | SV Singh | <ul><li>Contributed to Frontend Team</li><li>Designed & implemented `Comment` component</li><li>Connected `Interactions` with backend for liking & sharing</li><li>Refactored the backend to better support liking & sharing and made fixes on the frontend</li><li>Wrote cypress integration tests for `PostInteractions` and fixed up existing cypress integration tests to support authentication</li></ul> |
 | Thomas Holster | <ul><li>Contributed to the Backend Team</li><li>Refactored Activity and Feed endpoints</li></ul> |
 | Yulia Pechorina | <ul><li>Contributed to the Backend Team</li><li>Implemented a search endpoint for users and top/latest posts</li></ul> |
