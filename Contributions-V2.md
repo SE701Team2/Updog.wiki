@@ -4,6 +4,7 @@
 
 | Name |  Contributions |
 | ---- |  ------------- |
+| Template |<ul><li>Example</li><li>Example</li><li>Example</li></ul> |
 | Arathi Biju | <ul><li>Contributed to Frontend Team</li><li>Created `NotficationCard` component</li><li>Refactored `NotficationPageController` and implemented `Notification On-click`</li></ul>  |
 | Cheng-Zhen Yang | <ul><li>Owner/Design & Frontend Lead</li><li>Replace broken devops to working one</li><li>Create Figma design for Search page</li><li>Implement Post input component</li><li>Add tags and handles to post view</li><li>Implement and connect Search page</li><li>Restyle notifications to be responsive</li><li>Add support to get comments from getActivity</li><li>Record demo for presentation</li></ul> |
 | Danil Linkov | <ul><li>Contributed to the Backend Team</li><li>Created a user interests table in the db</li><li>Created an endpoint to return a list of all the user handles</li><li>Created an endpoint for submitting hashtags the user is interested in</li><li>Contributed to the swagger documentation and testing of created endpoints</li></ul> |
